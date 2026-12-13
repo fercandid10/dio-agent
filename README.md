@@ -129,6 +129,52 @@ dio-agent/
 
 ---
 
+---
+
+## 🛡️ Especialização em Cibersegurança – GuardAI
+
+Este projeto também conta com uma especialização experimental em cibersegurança, denominada **GuardAI**, desenvolvida para apoiar o aprendizado sobre segurança da informação e análise de vulnerabilidades.
+
+### 🎯 Objetivos
+
+- Identificar e compreender vulnerabilidades em aplicações.
+- Estudar ataques de SQL Injection em ambiente controlado.
+- Demonstrar a importância de consultas SQL parametrizadas.
+- Desenvolver boas práticas de programação segura.
+- Documentar testes e evidências técnicas.
+
+### 🔬 Laboratório prático: SQL Injection
+
+Foi desenvolvido um laboratório educacional utilizando Python e SQLite para demonstrar:
+
+- Como uma consulta SQL vulnerável pode permitir manipulação da autenticação.
+- Como entradas maliciosas podem comprometer uma consulta.
+- Como consultas parametrizadas ajudam a prevenir SQL Injection.
+
+**Resultado:** demonstração prática de autenticação vulnerável e autenticação protegida por consultas parametrizadas.
+
+### 🧰 Tecnologias utilizadas
+
+- Python 3
+- SQLite
+- Git e GitHub
+- PowerShell
+- Markdown
+
+### 📁 Evidências e documentação
+
+- `evidencias/relatorio-sql-injection.md`
+- `skills/vulnerability-analysis/SKILL.md`
+- `app.py`
+
+### ⚠️ Aviso de segurança
+
+Este laboratório possui finalidade exclusivamente educacional. Os testes são realizados em ambiente local e controlado, sem autorização ou acesso a sistemas de terceiros.
+
+---
+
+
+
 ## 🤝 Contribua
 
 Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um pull request.
