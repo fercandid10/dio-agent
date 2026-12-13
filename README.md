@@ -1,4 +1,6 @@
 # 🤖 DIO Agent
+![GuardAI - Laboratório de Cibersegurança](assets/guardai-banner.png)
+
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
 
