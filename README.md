@@ -162,12 +162,13 @@ Foi desenvolvido um laboratório educacional utilizando Python e SQLite para dem
 - Git e GitHub
 - PowerShell
 - Markdown
+## 📸 Evidências dos testes
 
-### 📁 Evidências e documentação
+### Teste de login com sucesso
+![Login com sucesso](assets/evidencias/teste-login-sucesso.png)
 
-- `evidencias/relatorio-sql-injection.md`
-- `skills/vulnerability-analysis/SKILL.md`
-- `app.py`
+### Teste de login inválido
+![Login inválido](assets/evidencias/teste-login-invalido.png)`
 
 ### ⚠️ Aviso de segurança
 
